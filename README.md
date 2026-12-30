@@ -4,7 +4,7 @@ I study Computer Science at UNSW in Sydney and build iOS apps and the services b
 
 ## Circuits Calendar
 
-I independently designed, built and launched an iOS app used by **around 2,200 Formula 1 fans**. It answers a question I have every race weekend in Sydney. *What time do I need to be awake for qualifying?*
+I independently designed, built and launched an iOS app used by **around 3,200 Formula 1 fans**. It answers a question I have every race weekend in Sydney. *What time do I need to be awake for qualifying?*
 
 [![Circuits Calendar widgets for iOS](https://circuitscalendar.com/assets/product-poster.png)](https://circuitscalendar.com)
 
